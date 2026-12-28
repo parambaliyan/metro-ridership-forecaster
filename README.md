@@ -1,2 +1,6 @@
-# metro-ridership-forecaster
-Forecasting New York subway ridership with Python, using MTA daily data, time-series methods and a Streamlit dashboard.
+# Metro Ridership Forecaster
+Forecasting New York subway ridership using MTA daily data.
+
+Author: Param Baliyan
+Organisation: Nexora Technologie
+Status: Setup and data inspection
